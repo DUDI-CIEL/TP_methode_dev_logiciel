@@ -81,6 +81,7 @@
     <ClCompile Include="exercice8_table_ascii.cpp" />
     <ClCompile Include="exercice9_taille_variables.cpp" />
     <ClCompile Include="exercice10_devinette.cpp" />
+    <ClCompile Include="exercice11_triangle.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

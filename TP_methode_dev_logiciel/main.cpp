@@ -2,6 +2,8 @@
 // Nom de l'auteur : Amaury Dudillieu Tison
 // Date de creation : 12/12/2026
 // Resume : menu principal donnant acces aux exercices 5 a 11 du TP.
+//          L'argument --test-devinette lance directement la recette de
+//          l'exercice 10 avec le nombre a deviner force a 3.
 #include <cstring>
 #include <iostream>
 
@@ -27,6 +29,7 @@ int main(int argc, char* argv[])
         std::cout << "8  - Table des codes ASCII (32 a 127)\n";
         std::cout << "9  - Taille des variables\n";
         std::cout << "10 - Jeu de devinette\n";
+        std::cout << "11 - Triangle d'etoiles\n";
         std::cout << "0  - Quitter\n";
         std::cout << "Votre choix : ";
         if (!(std::cin >> choix))
@@ -42,6 +45,7 @@ int main(int argc, char* argv[])
         case 8:  Exercice8TableAscii();     break;
         case 9:  Exercice9TailleVariables(); break;
         case 10: Exercice10Devinette(false); break;
+        case 11: Exercice11Triangle();      break;
         case 0:  std::cout << "Au revoir.\n"; break;
         default: std::cout << "Choix invalide.\n"; break;
         }
