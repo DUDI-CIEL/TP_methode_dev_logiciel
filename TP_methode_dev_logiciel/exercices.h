@@ -14,3 +14,6 @@ void Exercice7CaractereAscii();
 void Exercice8TableAscii();
 // Exercice 9 : taille des variables
 void Exercice9TailleVariables();
+// Exercice 10 : jeu de devinette (+ supplément 3)
+// modeTestRecette = true force le nombre a deviner a 3 (recette du sujet, section 10.3)
+void Exercice10Devinette(bool modeTestRecette);

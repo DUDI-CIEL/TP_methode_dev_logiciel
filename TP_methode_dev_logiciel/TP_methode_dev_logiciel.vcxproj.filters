@@ -34,5 +34,8 @@
     <ClCompile Include="exercice9_taille_variables.cpp">
       <Filter>Fichiers sources</Filter>
     </ClCompile>
+    <ClCompile Include="exercice10_devinette.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
