@@ -10,3 +10,5 @@ void Exercice5Abonnement();
 void Exercice6Caisse();
 // Exercice 7 : affichage d'un caractère et de son code ASCII
 void Exercice7CaractereAscii();
+// Exercice 8 : table des codes ASCII de 32 a 127
+void Exercice8TableAscii();

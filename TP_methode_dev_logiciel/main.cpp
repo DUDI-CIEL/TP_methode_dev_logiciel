@@ -16,6 +16,7 @@ int main()
         std::cout << "5  - Estimation du cout d'un abonnement telephonique\n";
         std::cout << "6  - Calcul de caisse\n";
         std::cout << "7  - Caractere et code ASCII\n";
+        std::cout << "8  - Table des codes ASCII (32 a 127)\n";
         std::cout << "0  - Quitter\n";
         std::cout << "Votre choix : ";
         if (!(std::cin >> choix))
@@ -28,6 +29,7 @@ int main()
         case 5:  Exercice5Abonnement();     break;
         case 6:  Exercice6Caisse();         break;
         case 7:  Exercice7CaractereAscii(); break;
+        case 8:  Exercice8TableAscii();     break;
         case 0:  std::cout << "Au revoir.\n"; break;
         default: std::cout << "Choix invalide.\n"; break;
         }
