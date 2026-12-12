@@ -12,3 +12,5 @@ void Exercice6Caisse();
 void Exercice7CaractereAscii();
 // Exercice 8 : table des codes ASCII de 32 a 127
 void Exercice8TableAscii();
+// Exercice 9 : taille des variables
+void Exercice9TailleVariables();
