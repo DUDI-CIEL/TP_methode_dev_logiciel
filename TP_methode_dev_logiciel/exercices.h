@@ -3,3 +3,6 @@
 // Date de creation : 12/12/2026
 // Resume : declarations des exercices 5 a 11 du TP Methode de developpement logiciel
 #pragma once
+
+// Exercice 5 : estimation du cout d'un abonnement telephonique (+ supplément 1)
+void Exercice5Abonnement();

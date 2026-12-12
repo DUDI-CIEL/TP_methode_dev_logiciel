@@ -13,6 +13,7 @@ int main()
     while (choix != 0)
     {
         std::cout << "\n=== TP Methode de developpement logiciel ===\n";
+        std::cout << "5  - Estimation du cout d'un abonnement telephonique\n";
         std::cout << "0  - Quitter\n";
         std::cout << "Votre choix : ";
         if (!(std::cin >> choix))
@@ -22,6 +23,7 @@ int main()
 
         switch (choix)
         {
+        case 5:  Exercice5Abonnement();     break;
         case 0:  std::cout << "Au revoir.\n"; break;
         default: std::cout << "Choix invalide.\n"; break;
         }
