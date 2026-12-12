@@ -1,11 +1,30 @@
 // Nom du projet : TP_methode_dev_logiciel
 // Nom de l'auteur : Amaury Dudillieu Tison
 // Date de creation : 12/12/2026
-// Resume : programme principal du TP Methode de developpement logiciel.
+// Resume : menu principal donnant acces aux exercices 5 a 11 du TP.
 #include <iostream>
+
+#include "exercices.h"
 
 int main()
 {
-    std::cout << "TP Methode de developpement logiciel\n";
+    int choix = -1;
+    // Afficher le menu tant que l'utilisateur ne choisit pas 0 (quitter)
+    while (choix != 0)
+    {
+        std::cout << "\n=== TP Methode de developpement logiciel ===\n";
+        std::cout << "0  - Quitter\n";
+        std::cout << "Votre choix : ";
+        if (!(std::cin >> choix))
+        {
+            return 0; // fin de saisie (EOF)
+        }
+
+        switch (choix)
+        {
+        case 0:  std::cout << "Au revoir.\n"; break;
+        default: std::cout << "Choix invalide.\n"; break;
+        }
+    }
     return 0;
 }
