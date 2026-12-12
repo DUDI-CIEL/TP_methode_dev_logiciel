@@ -6,3 +6,5 @@
 
 // Exercice 5 : estimation du cout d'un abonnement telephonique (+ supplément 1)
 void Exercice5Abonnement();
+// Exercice 6 : calcul de caisse (+ supplément 2)
+void Exercice6Caisse();
