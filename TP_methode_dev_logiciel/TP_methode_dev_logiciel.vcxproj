@@ -71,6 +71,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClInclude Include="exercices.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp" />
