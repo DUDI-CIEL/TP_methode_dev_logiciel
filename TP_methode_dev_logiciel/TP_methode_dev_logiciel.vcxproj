@@ -77,6 +77,7 @@
     <ClCompile Include="main.cpp" />
     <ClCompile Include="exercice5_abonnement.cpp" />
     <ClCompile Include="exercice6_caisse.cpp" />
+    <ClCompile Include="exercice7_caractere_ascii.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

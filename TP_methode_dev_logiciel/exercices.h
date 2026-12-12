@@ -8,3 +8,5 @@
 void Exercice5Abonnement();
 // Exercice 6 : calcul de caisse (+ supplément 2)
 void Exercice6Caisse();
+// Exercice 7 : affichage d'un caractère et de son code ASCII
+void Exercice7CaractereAscii();
